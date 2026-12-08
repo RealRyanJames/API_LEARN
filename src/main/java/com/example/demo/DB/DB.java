@@ -1,7 +1,7 @@
 package com.example.demo.DB;
 
 public interface DB {
- boolean onConnection();
+ boolean onConnection(String data);
  int args();
  String connectString();
 }

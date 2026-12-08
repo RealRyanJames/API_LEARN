@@ -13,7 +13,7 @@ public class DBClient implements DB {
  private static String URI_CONNECTION = "mongodb://localhost:27017";
 
  @Override
- public boolean onConnection() {
+ public boolean onConnection(String data) {
   if (this.connectString().contains(URI_CONNECTION)) {
    try {
     MongoClient client = MongoClients.create(
@@ -22,11 +22,12 @@ public class DBClient implements DB {
       .build()
     );
 
-    Document doc = new Document("_id", "Connected");
+    Document info = new Document("_id", data);
 
     MongoDatabase db = client.getDatabase("API");
     MongoCollection<Document> coll = db.getCollection("APICode");
-    coll.insertOne(doc);
+    // coll.insertOne(doc);
+    coll.insertOne(info);
     return true;
    } catch (Exception ce) {
     System.out.println(ce.getMessage());

@@ -9,7 +9,7 @@ jobs:
     defaults:
       run:
 
-        working-directory: ./
+        working-directory: E:\Projects\app\API_LEARN
     runs-on: windows-latest
     steps:
       - uses: actions/setup-java@v6

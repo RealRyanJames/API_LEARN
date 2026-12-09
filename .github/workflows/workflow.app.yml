@@ -6,10 +6,6 @@ on:
       - main
 jobs:
   build:
-    defaults:
-      run:
-
-        working-directory: app\API_LEARN
     runs-on: windows-latest
     steps:
       - uses: actions/setup-java@v6

@@ -13,4 +13,4 @@ jobs:
           distribution: oracle
           java-version: '25'
       - name: Build
-        run: mvn -Dmaven.repo.local=D:\Projects\app\API_LEARN clean package
+        run: mvn clean package

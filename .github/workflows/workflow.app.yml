@@ -9,4 +9,4 @@ jobs:
     name: LearnActionsJob
     runs-on: ubuntu-latest
     steps:
-      - run: mvn compile
+      - run: mvn clean install

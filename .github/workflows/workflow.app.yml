@@ -8,7 +8,7 @@ jobs:
   build:
     defaults:
       run:
-        working-directory: java
+        working-directory: src
 
     runs-on: ubuntu-latest
     steps:

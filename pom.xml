@@ -29,8 +29,10 @@
                 <artifactId>mongodb-driver-sync</artifactId>
                 <version>5.16.0</version>
                 <configuration>
+
                     <toolchains>
                         <jdk>
+                            <source>25</source>
                             <version>25</version>
                         </jdk>
                     </toolchains>

@@ -25,11 +25,10 @@
     <build>
         <plugins>
             <plugin>
-                <groupId>org.mongodb</groupId>
-                <artifactId>mongodb-driver-sync</artifactId>
-                <version>5.16.0</version>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-toolchains-plugin</artifactId>
+                <version>3.3.0</version>
                 <configuration>
-
                     <toolchains>
                         <jdk>
                             <source>25</source>

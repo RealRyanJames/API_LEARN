@@ -5,10 +5,14 @@ on:
     branches:
       - main
 jobs:
-  push_job:
-    name: LearnActionsJob
+  build:
+    defaults:
+      run:
+        working-directory: java
+
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v2
       - run: |
           cd ./
           mvn clean package test

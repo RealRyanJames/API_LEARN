@@ -8,7 +8,7 @@ jobs:
   build:
     defaults:
       run:
-        working-directory: API_LEARN
+        working-directory: ./
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v2

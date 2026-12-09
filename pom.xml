@@ -29,7 +29,7 @@
                 <artifactId>maven-toolchains-plugin</artifactId>
                 <version>3.3.0</version>
                 <configuration>
-                    
+
                     <archiveClasses>true</archiveClasses>
                     <sourceDirectory>src</sourceDirectory>
                     <toolchains>
